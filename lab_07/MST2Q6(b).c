@@ -7,15 +7,15 @@ int main() {
     scanf("%d", &n);
     
     printf("Fibonacci Series: ");
-    
-    for (int i = 1; i <= n; i++) {
-        printf("%d ", num1);
-        nextNum = num1 + num2; 
-        num1 = num2;           
-        num2 = nextNum;        
-          if(num2 % 2==0){ 
-           Esum = Esum + num2;        
+     for (int i = 1; i <= n; i++) {
+    printf("%d ", num1);
+    if (num1 % 2 == 0) {
+        Esum = Esum + num1;
     }
+    nextNum = num1 + num2;
+    num1 = num2;
+    num2 = nextNum;
+
         }   
     printf("\nSum of even terms: %d", Esum);
     return 0;
