@@ -1,7 +1,7 @@
 // A program in c to print all number between 1 to n that are divisible by 3 but not by 5  and count them ....
 #include <stdio.h> 
 int main() {
-    printf("YASHASWI PANDEY")
+    printf("YASHASWI PANDEY \n")
     int n, count = 0;
     printf("Enter the value of n: ");
     scanf("%d", &n);
